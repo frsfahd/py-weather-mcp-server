@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/home/farras/Projects/weather-mcp-server",
+        "run",
+        "weather.py"
+      ]
+    }
+  }
+}
